@@ -67,10 +67,14 @@ def detect_tools():
     return results
 
 
+
 def check_os_compatibility():
     """Check operating system compatibility."""
 
-    from config_manager import get_configured_tools
+    try:
+        from .config_manager import get_configured_tools
+    except ImportError:
+        from config_manager import get_configured_tools
 
     current_os = platform.system()
     configured_tools = get_configured_tools()
@@ -88,6 +92,7 @@ def check_os_compatibility():
         })
 
     return results
+
 
 
 def get_tool_versions():
