@@ -1,0 +1,15 @@
+
+{
+    "tools": [
+        {
+            "name": "NGSpice",
+            "command": "ngspice",
+            "description": "Circuit simulation engine",
+            "supported_os": [
+                "Windows",
+                "Linux"
+            ],
+            "required": true
+        }
+    ]
+}
