@@ -1,15 +1,16 @@
-
 {
+    "ngspice": {
+        "name": "NGSpice",
+        "version": "47",
+        "path": "D:\\ngspice-47_64\\Spice64\\bin\\ngspice.exe",
+        "os": [
+            "Windows"
+        ]
+    },
     "tools": [
         {
-            "name": "NGSpice",
-            "command": "ngspice",
-            "description": "Circuit simulation engine",
-            "supported_os": [
-                "Windows",
-                "Linux"
-            ],
-            "required": true
+            "name": "ngspice",
+            "path": "D:\\ngspice-47_64\\Spice64\\bin\\ngspice_con.exe"
         }
     ]
 }
